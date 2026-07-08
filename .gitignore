@@ -1,0 +1,8 @@
+# 编译产物（二进制，不提交）
+*.out
+*.o
+*.exe
+
+# 保留 .vscode/ 下的所有 json 配置文件
+!.vscode/
+!.vscode/**
