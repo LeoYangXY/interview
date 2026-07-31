@@ -14,8 +14,13 @@
             "MIMode": "gdb",
             "setupCommands": [
                 {
-                    "description": "Enable pretty-printing for gdb",
-                    "text": "enable pretty-printing",
+                    "description": "启用 GDB STL Pretty Printing（注意前面的 - 才是 GDB/MI 命令）",
+                    "text": "-enable-pretty-printing",
+                    "ignoreFailures": true
+                },
+                {
+                    "description": "取消打印元素数量限制，vector/set 里的值全部显示",
+                    "text": "set print elements 0",
                     "ignoreFailures": true
                 }
             ],
